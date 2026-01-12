@@ -1,0 +1,152 @@
+.log-entry {
+  background: white;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-left: 4px solid #d9d9d9;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.2s;
+}
+
+.log-entry:hover {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.log-level-error {
+  border-left-color: #ff4d4f;
+  background: #fff1f0;
+}
+
+.log-level-warn {
+  border-left-color: #faad14;
+  background: #fffbe6;
+}
+
+.log-level-info {
+  border-left-color: #1890ff;
+  background: #e6f7ff;
+}
+
+.log-level-debug {
+  border-left-color: #8c8c8c;
+  background: #fafafa;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.log-main-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.log-level-badge {
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.log-level-badge.error {
+  background: #ff4d4f;
+  color: white;
+}
+
+.log-level-badge.warn {
+  background: #faad14;
+  color: white;
+}
+
+.log-level-badge.info {
+  background: #1890ff;
+  color: white;
+}
+
+.log-level-badge.debug {
+  background: #8c8c8c;
+  color: white;
+}
+
+.log-timestamp {
+  font-size: 13px;
+  color: #595959;
+  font-family: 'Courier New', monospace;
+}
+
+.log-resource-id {
+  font-size: 13px;
+  color: #8c8c8c;
+  background: white;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+}
+
+.expand-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #595959;
+  padding: 4px 8px;
+  transition: color 0.2s;
+}
+
+.expand-button:hover {
+  color: #1890ff;
+}
+
+.log-message {
+  font-size: 14px;
+  color: #1a1a1a;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  word-break: break-word;
+}
+
+.log-details {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.detail-row {
+  display: flex;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.detail-row.metadata {
+  flex-direction: column;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #595959;
+  min-width: 100px;
+  margin-right: 12px;
+}
+
+.detail-value {
+  color: #1a1a1a;
+  font-family: 'Courier New', monospace;
+  word-break: break-all;
+}
+
+.detail-value pre {
+  margin: 8px 0 0 0;
+  padding: 12px;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #d9d9d9;
+  overflow-x: auto;
+  font-size: 12px;
+}

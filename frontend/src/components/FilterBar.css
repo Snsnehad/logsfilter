@@ -1,0 +1,123 @@
+/* Container */
+.filter-bar {
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 28px;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.06),
+    0 2px 8px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f0f0f0;
+}
+
+/* Header */
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.filter-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+  letter-spacing: -0.3px;
+}
+
+/* Clear button */
+.clear-button {
+  padding: 8px 16px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+
+.clear-button:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+}
+
+.clear-button:active {
+  transform: scale(0.97);
+}
+
+/* Grid */
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* Group */
+.filter-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.filter-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 6px;
+}
+
+/* Inputs & Selects */
+.filter-input,
+.filter-select {
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  color: #111827;
+  background: #ffffff;
+  transition: all 0.2s ease;
+}
+
+/* Placeholder */
+.filter-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Focus */
+.filter-input:focus,
+.filter-select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Hover */
+.filter-input:hover,
+.filter-select:hover {
+  border-color: #d1d5db;
+}
+
+/* Date input icon spacing */
+input[type="datetime-local"] {
+  padding-right: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filter-bar {
+    padding: 20px;
+  }
+
+  .filter-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .filter-header h2 {
+    font-size: 20px;
+  }
+}
